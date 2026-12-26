@@ -1,0 +1,37 @@
+{
+  "name": "BotArena",
+  "tagline": "A replayable duel arena for autonomous bots",
+  "description": "Two bot strategies fight sealed-bid auctions over 30 delivery orders (size 1-5, ceiling 8-28, 24 capacity each, cost 3/unit, lowest valid bid wins, fixed seat priority on ties). The identical sequence is replayed with seats swapped. Deterministic seeded replays with a visible log hash, a round-robin leaderboard, version comparison on identical tasks, and a developer page with JSON log export/import.",
+  "entry": "game/index.html",
+  "offline": true,
+  "networkRequests": false,
+  "screens": [
+    "Arena / live duel",
+    "Replay",
+    "Leaderboard",
+    "Version comparison",
+    "Developer"
+  ],
+  "bots": [
+    "Sprint",
+    "Marge",
+    "Taktik",
+    "Taktik v2",
+    "Zufall-fix"
+  ],
+  "screenshots": [
+    "screenshots/01-arena-live.png",
+    "screenshots/02-replay.png",
+    "screenshots/03-leaderboard.png",
+    "screenshots/04-version-comparison.png"
+  ],
+  "determinism": "Orders and bot RNG derive only from the seed (xmur3 + mulberry32). Same seed and same bots always produce the same duel log and hash.",
+  "exampleDuel": {
+    "seed": "arena-1",
+    "botX": "taktik",
+    "botY": "sprint",
+    "logHash": "da00b9036dcd"
+  },
+  "tests": "node tests/test.mjs (38 checks)",
+  "license": "MIT"
+}
