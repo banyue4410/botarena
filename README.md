@@ -1,5 +1,9 @@
 # BotArena
 
+[![make.fun](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/banyue4410/botarena/rank.svg)
+![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/banyue4410/botarena/reward.svg)
+
 A replayable duel arena for autonomous bots. Two bot strategies fight sealed-bid
 auctions over 30 delivery orders; the identical order sequence is then replayed
 with seats swapped. Everything is deterministic: same seed + same bots = exactly
